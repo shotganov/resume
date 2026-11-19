@@ -1,540 +1,130 @@
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Резюме — Шаганов Егор — React-разработчик</title>
+  <title>Резюме — Шаганов Егор — Frontend-разработчик</title>
   <style>
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: #f8f6f2;
-      color: #1f1f1f;
-      margin: 0;
-      padding: 32px;
-    }
-
-    .container {
-      max-width: 920px;
-      margin: 0 auto;
-      background: #fff;
-      padding: 36px 40px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
-      border-radius: 18px;
-    }
-
-    h1 {
-      margin: 0 0 24px;
-      font-size: 24px;
-      color: #b57944;
-      letter-spacing: .04em;
-      text-transform: uppercase;
-    }
-
-    .two-col {
-      display: flex;
-      gap: 24px;
-      align-items: flex-start;
-    }
-
-    .label {
-      width: 190px;
-      flex-shrink: 0;
-      font-weight: 700;
-      color: #8f5f36;
-      text-transform: uppercase;
-      letter-spacing: .04em;
-      font-size: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .section {
-      border-top: 2px solid #ecd8c3;
-      padding-top: 22px;
-      margin-top: 26px;
-    }
-
-    .text {
-      font-size: 15px;
-      line-height: 1.7;
-      flex: 1;
-    }
-
-    .header-name {
-      font-size: 30px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .header-role {
-      font-size: 18px;
-      color: #b57944;
-      margin-bottom: 12px;
-      font-weight: 600;
-    }
-
-    .muted {
-      color: #666;
-      font-size: 14px;
-      line-height: 1.6;
-    }
-
-    .photo {
-      width: 160px;
-      height: 160px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 4px solid #f1e3d3;
-    }
-
-    .experience {
-      margin-bottom: 24px;
-    }
-
-    .experience:last-child {
-      margin-bottom: 0;
-    }
-
-    .experience-period {
-      color: #5f5f5f;
-      font-size: 13px;
-      line-height: 1.4;
-      font-weight: 400;
-      text-transform: none;
-      letter-spacing: normal;
-    }
-
-    .experience-title {
-      font-weight: 700;
-      font-size: 17px;
-      margin-bottom: 0;
-      line-height: 1.3;
-    }
-
-    .experience-city {
-      color: #666;
-      font-size: 15px;
-      font-weight: 400;
-      margin-bottom: 4px;
-      line-height: 1.4;
-    }
-
-    .experience-role {
-      font-weight: 500;
-      font-size: 17px;
-      margin-top: 2px;
-      margin-bottom: 6px;
-      line-height: 1.3;
-    }
-
-    .experience-meta {
-      color: #777;
-      font-size: 13px;
-      margin-bottom: 8px;
-    }
-
-    .project {
-      margin-bottom: 18px;
-    }
-
-    .project:last-child {
-      margin-bottom: 0;
-    }
-
-    .project-title {
-      font-weight: 700;
-      font-size: 16px;
-      margin-bottom: 4px;
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .project-title .repo {
-      font-weight: 400;
-      font-size: 13px;
-    }
-
-    .project-title .repo a {
-      color: #8f5f36;
-      border-bottom-color: rgba(143, 95, 54, .3);
-    }
-
-    .project-title .repo a:hover {
-      border-bottom-color: #b57944;
-    }
-
-    .project-stack {
-      font-size: 13px;
-      color: #888;
-      margin-bottom: 6px;
-    }
-
-    ul {
-      margin: 8px 0 0 18px;
-      padding: 0;
-    }
-
-    li {
-      margin-bottom: 5px;
-    }
-
-    a {
-      color: #1f1f1f;
-      text-decoration: none;
-      border-bottom: 1px solid rgba(31, 31, 31, .35);
-      transition: border-color .2s;
-    }
-
-    a:hover {
-      border-bottom-color: #b57944;
-    }
-
-    .skills div {
-      margin-bottom: 8px;
-    }
-
-    .skills span {
-      font-weight: 700;
-    }
-
-    @media (max-width: 760px) {
-      body {
-        padding: 16px;
-      }
-
-      .container {
-        padding: 24px 20px;
-      }
-
-      .two-col {
-        flex-direction: column;
-      }
-
-      .label {
-        width: auto;
-      }
-    }
+    :root { --accent: #a76835; --accent-dark: #80502d; --line: #ead8c8; --ink: #1f1f1f; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 32px; color: var(--ink); background: #f8f6f2; font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+    .container { max-width: 920px; margin: 0 auto; padding: 36px 40px; background: #fff; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+    h1 { margin: 0 0 24px; color: var(--accent); font-size: 24px; letter-spacing: .04em; text-transform: uppercase; }
+    .section { margin-top: 26px; padding-top: 22px; border-top: 2px solid var(--line); }
+    .two-col { display: flex; align-items: flex-start; gap: 24px; }
+    .label { width: 190px; flex-shrink: 0; color: var(--accent-dark); font-size: 14px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    .text { flex: 1; font-size: 15px; line-height: 1.7; }
+    .photo { width: 160px; height: 160px; object-fit: cover; border: 4px solid #f1e3d3; border-radius: 50%; }
+    .header-name { margin-bottom: 6px; font-size: 30px; font-weight: 700; }
+    .header-role { margin-bottom: 12px; color: var(--accent); font-size: 18px; font-weight: 600; }
+    .muted { color: #666; font-size: 14px; line-height: 1.6; }
+    a { color: var(--ink); text-decoration: none; border-bottom: 1px solid rgba(31,31,31,.35); }
+    a:hover { border-bottom-color: var(--accent); }
+    .skills div { margin-bottom: 8px; }
+    .skills span { font-weight: 700; }
+    .experience-title { font-size: 17px; font-weight: 700; }
+    .experience-city { color: #666; }
+    .experience-role { margin: 2px 0 6px; font-size: 17px; font-weight: 500; }
+    .experience-meta { margin-bottom: 8px; color: #777; font-size: 13px; }
+    ul { margin: 8px 0 0 18px; padding: 0; }
+    li { margin-bottom: 5px; }
+    .project { margin-bottom: 20px; }
+    .project:last-child { margin-bottom: 0; }
+    .project-title { font-size: 16px; font-weight: 700; }
+    .project-stack { margin-bottom: 6px; color: #777; font-size: 13px; }
+    @media (max-width: 760px) { body { padding: 16px; } .container { padding: 24px 20px; } .two-col { flex-direction: column; } .label { width: auto; } }
   </style>
 </head>
-
 <body>
-  <div class="container">
+  <main class="container">
     <h1>Резюме</h1>
 
-    <!-- Шапка -->
-    <div class="section">
+    <section class="section">
       <div class="two-col">
-        <div class="label">
-          <img class="photo" src="photo_2026-04-05_14-08-061.jpg" alt="Шаганов Егор">
-        </div>
-
+        <div class="label"><img class="photo" src="photo_2026-04-05_14-08-061.jpg" alt="Егор Шаганов"></div>
         <div class="text">
           <div class="header-name">Шаганов Егор</div>
-          <div class="header-role">React-разработчик</div>
-
+          <div class="header-role">Frontend-разработчик</div>
           <div class="muted">
             <div><strong>Тел.:</strong> +7 901 281 12 46</div>
-            <div>г. Москва · удалённый или офисный формат · готов к переезду</div>
-            <div>
-              <a href="https://github.com/shotganov" target="_blank" rel="noopener">
-                github.com/shotganov
-              </a>
-              |
-              <a href="mailto:shaganovey@gmail.com">
-                shaganovey@gmail.com
-              </a>
-            </div>
+            <div>г. Иваново · удалённый или офисный формат</div>
+            <div><a href="https://github.com/shotganov" target="_blank" rel="noopener">github.com/shotganov</a> · <a href="mailto:shaganovey@gmail.com">shaganovey@gmail.com</a></div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Обо мне -->
-    <div class="section">
+    <section class="section">
       <div class="two-col">
         <div class="label">Обо мне</div>
-
-        <div class="text">
-          Бакалавр по направлению «Программная инженерия». Frontend-разработчик
-          с практическим опытом разработки на React и TypeScript. Работал над
-          веб-приложениями в команде, реализовывал пользовательские интерфейсы,
-          интеграцию с REST API и переиспользуемые компоненты. В учебных и
-          собственных проектах также работал с NestJS, ASP.NET Core,
-          PostgreSQL и WebSocket.
-        </div>
+        <div class="text">Бакалавр по направлению «Программная инженерия». Frontend-разработчик с опытом трёхмесячной практики в IT-компании и разработки учебных и собственных проектов. Создаю интерфейсы на React и TypeScript, работаю с REST API, состоянием приложения и адаптивной вёрсткой.</div>
       </div>
-    </div>
+    </section>
 
-    <!-- Навыки -->
-    <div class="section">
+    <section class="section">
       <div class="two-col">
         <div class="label">Навыки</div>
-
         <div class="text skills">
-          <div>
-            <span>Frontend:</span>
-            React, Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS
-          </div>
-
-          <div>
-            <span>SPA и состояние:</span>
-            Redux Toolkit, RTK Query, TanStack Query, Context API,
-            Feature-Sliced Design (FSD)
-          </div>
-
-          <div>
-            <span>UI и инструменты:</span>
-            Material UI, Tailwind CSS, Storybook, Figma,
-            Webpack, Git, Jest, GitLab CI
-          </div>
-
-          <div>
-            <span>Интеграции:</span>
-            REST API, WebSocket, JWT, Swagger · NestJS, Express (Node.js),
-            ASP.NET Core (C#), SQL
-          </div>
+          <div><span>Frontend:</span> React, JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS, адаптивная вёрстка</div>
+          <div><span>Состояние и данные:</span> Redux Toolkit, RTK Query, TanStack Query, Context API, REST API</div>
+          <div><span>Инструменты:</span> Git, GitLab, Figma, Storybook, Webpack, Vite, Material UI, Tailwind CSS</div>
+          <div><span>Дополнительно:</span> Next.js, WebSocket, JWT, NestJS, ASP.NET Core, SQL</div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Опыт -->
-    <div class="section">
+    <section class="section">
       <div class="two-col">
-        <div class="label">
-          Опыт работы
-          <div class="experience-period">
-            Июнь 2025 — <br>
-            Июнь 2026 <br>
-            1 год
-          </div>
-
-        </div>
-
+        <div class="label">Опыт работы</div>
         <div class="text">
-          <div class="experience">
-            <div class="experience-title">
-              Инвольта
-            </div>
-            <div class="experience-city">
-              Иваново (Ивановская область)
-            </div>
-            <div class="experience-role">
-              Frontend-разработчик
-            </div>
-
-            <div class="experience-meta">
-              React · TypeScript · Next.js · Redux Toolkit
-            </div>
-
+          <article>
+            <div class="experience-title">Инвольта</div>
+            <div class="experience-city">Иваново</div>
+            <div class="experience-role">Практикант, Frontend-разработчик · 3 месяца</div>
+            <div class="experience-meta">React · TypeScript · REST API · Git · Figma</div>
             <ul>
-              <li>
-                Разрабатывал frontend веб-приложения на React и Next.js
-                с использованием TypeScript в составе команды.
-              </li>
-
-              <li>
-                Интегрировал frontend с REST API, работал с получением,
-                обработкой и отображением серверных данных.
-              </li>
-
-              <li>
-                Разрабатывал переиспользуемые React-компоненты и поддерживал
-                существующие UI-модули.
-              </li>
-
-              <li>
-                Работал с Next.js при разработке страниц и функциональности
-                веб-приложения.
-              </li>
-
-              <li>
-                Исправлял ошибки, дорабатывал существующий функционал
-                и участвовал в рефакторинге.
-              </li>
-
-              <li>
-                Работал в команде с использованием Git и взаимодействовал
-                с другими разработчиками при реализации смежных задач.
-              </li>
+              <li>Дорабатывал интерфейсы веб-приложения по макетам Figma: вёрстка страниц и адаптация компонентов под разные размеры экрана.</li>
+              <li>Разрабатывал отдельные React-компоненты и формы, использовал TypeScript для типизации props, данных и обработчиков событий.</li>
+              <li>Подключал клиентскую часть к REST API: отображение загрузки и ошибок, вывод данных, обработка отправки форм.</li>
+              <li>Исправлял UI-баги и небольшие задачи в существующем коде: валидация полей, состояния элементов, отображение данных.</li>
+              <li>Работал через Git: создавал ветки под задачи, оформлял коммиты и вносил правки после обратной связи наставника.</li>
             </ul>
-          </div>
+          </article>
         </div>
       </div>
-    </div>
+    </section>
 
-
-    <!-- <div class="section">
+    <section class="section">
       <div class="two-col">
         <div class="label">Проекты</div>
-
         <div class="text">
-
-          <div class="project">
-            <div class="project-title">
-              Социальная сеть
-              <span class="repo">
-                <a href="https://github.com/shotganov/Ripple" target="_blank" rel="noopener">
-                  GitHub ↗
-                </a>
-              </span>
-            </div>
-
-            <div class="project-stack">
-              React · TypeScript · TanStack Query · Redux Toolkit ·
-              Material UI · NestJS · WebSocket · PostgreSQL · Prisma ·
-              Jest · GitLab CI
-            </div>
-
-            Веб-приложение социальной сети с лентой постов и взаимодействием
-            пользователей.
-
-            <ul>
-              <li>
-                Построил структуру проекта по Feature-Sliced Design:
-                разделение на слои, переиспользуемые модули и контроль
-                направления импортов.
-              </li>
-
-              <li>
-                Организовал работу с серверными данными через TanStack Query:
-                бесконечная лента, кеширование и оптимистичные обновления
-                интерфейса.
-              </li>
-
-              <li>
-                Реализовал личные сообщения в реальном времени через WebSocket.
-              </li>
-
-              <li>
-                Разработал административную часть с модерацией контента,
-                статистикой, логированием и CI-проверками.
-              </li>
-            </ul>
-          </div>
-
-        
-          <div class="project">
-            <div class="project-title">
-              Доставка еды
-              <span class="repo">
-                <a href="https://github.com/shotganov/DeliverySushi" target="_blank" rel="noopener">
-                  GitHub ↗
-                </a>
-              </span>
-            </div>
-
-            <div class="project-stack">
-              React · TypeScript · ASP.NET Core · SQL Server ·
-              Entity Framework · JWT
-            </div>
-
-            Fullstack веб-приложение для сервиса доставки еды
-            с пользовательским интерфейсом и админ-панелью.
-
-            <ul>
-              <li>
-                Спроектировал сценарий заказа от каталога и корзины
-                до изменения статуса в административной панели.
-              </li>
-
-              <li>
-                Спроектировал backend по принципам чистой архитектуры:
-                слои Domain, Application, Infrastructure и API,
-                бизнес-логика изолирована от инфраструктуры.
-              </li>
-
-              <li>
-                Интегрировал React-клиент с защищённым REST API:
-                аутентификация через ASP.NET Identity и JWT.
-              </li>
-            </ul>
-          </div>
-
-         
-          <div class="project">
-            <div class="project-title">
-              Глобальный чат
-              <span class="repo">
-                <a href="https://github.com/shotganov/GlobalChat" target="_blank" rel="noopener">
-                  GitHub ↗
-                </a>
-              </span>
-            </div>
-
-            <div class="project-stack">
-              React · TypeScript · Redux Toolkit · Express · JWT
-            </div>
-
-            SPA глобального чата с авторизацией и защищённым доступом
-            к сообщениям.
-
-            <ul>
-              <li>
-                Оптимизировал отображение истории сообщений виртуализацией.
-              </li>
-
-              <li>
-                Организовал управление состоянием и авторизацией в клиенте
-                через Redux Toolkit и JWT.
-              </li>
-
-              <li>
-                Разработал и задокументировал API на Express:
-                JWT-аутентификация, хеширование паролей bcrypt и Swagger.
-              </li>
-            </ul>
-          </div>
-
+          <article class="project">
+            <div class="project-title">Социальная сеть · <a href="https://github.com/shotganov/Ripple" target="_blank" rel="noopener">GitHub</a></div>
+            <div class="project-stack">React · TypeScript · TanStack Query · Redux Toolkit · NestJS · WebSocket · PostgreSQL</div>
+            Веб-приложение социальной сети с лентой постов, авторизацией и личными сообщениями в реальном времени.
+          </article>
+          <article class="project">
+            <div class="project-title">Доставка еды · <a href="https://github.com/shotganov/DeliverySushi" target="_blank" rel="noopener">GitHub</a></div>
+            <div class="project-stack">React · TypeScript · ASP.NET Core · SQL Server · JWT</div>
+            Fullstack-приложение для сервиса доставки с пользовательской частью и административной панелью.
+          </article>
         </div>
       </div>
-    </div> -->
+    </section>
 
-    <!-- Образование -->
-    <div class="section">
+    <section class="section">
       <div class="two-col">
         <div class="label">Образование</div>
-
-        <div class="text">
-          <strong>
-            Ивановский государственный энергетический университет
-          </strong>
-          <br>
-          Бакалавриат, Программная инженерия
-          <br>
-          2022 — 2026
-        </div>
+        <div class="text"><strong>Ивановский государственный энергетический университет</strong><br>Бакалавриат, «Программная инженерия»<br>2022 — 2026</div>
       </div>
-    </div>
+    </section>
 
-    <!-- Курсы -->
-    <div class="section">
+    <section class="section">
       <div class="two-col">
-        <div class="label">Курсы</div>
-
-        <div class="text">
-          <strong>Т-Академия</strong> — Frontend-разработка
-        </div>
+        <div class="label">Курсы и языки</div>
+        <div class="text"><strong>Т-Академия</strong> — Frontend-разработка<br><strong>Русский</strong> — родной · <strong>Английский</strong> — B1</div>
       </div>
-    </div>
-
-    <!-- Языки -->
-    <div class="section">
-      <div class="two-col">
-        <div class="label">Языки</div>
-
-        <div class="text">
-          <strong>Русский</strong> — родной
-          <br>
-          <strong>Английский</strong> — B2
-        </div>
-      </div>
-    </div>
-
-  </div>
+    </section>
+  </main>
 </body>
-
 </html>
